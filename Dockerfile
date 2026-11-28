@@ -23,9 +23,6 @@ COPY nginx.conf.template /etc/nginx/nginx.conf.template
 COPY start.sh /start.sh
 RUN chmod +x /start.sh
 
-# Volume path for panel data
-VOLUME ["/etc/x-ui"]
-
 EXPOSE 3000
 
 CMD ["/start.sh"]
